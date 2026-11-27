@@ -140,7 +140,11 @@ impl App {
     fn events(&mut self) {
         while let Ok(event) = self.service.events.try_recv() {
             match event {
-                Event::Status(s) => self.status = s,
+                Event::Status(s) => {
+                    if !self.ready {
+                        self.status = s;
+                    }
+                }
                 Event::Ready => {
                     self.ready = true;
                     self.status = "Tor está conectado".into();

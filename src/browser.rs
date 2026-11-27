@@ -84,7 +84,7 @@ pub fn create(
     let view = builder.build_as_child(frame)?;
     #[cfg(target_os = "linux")]
     {
-        use webkit2gtk::prelude::*;
+        use webkit2gtk::{SettingsExt, WebViewExt};
         use wry::WebViewExtUnix;
         if let Some(settings) = view.webview().settings() {
             settings.set_enable_webrtc(false);
