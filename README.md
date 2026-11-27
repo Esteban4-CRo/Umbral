@@ -192,7 +192,5 @@ En Windows MSVC añade `+stable-x86_64-pc-windows-msvc` después de `cargo`. El 
 - [Arti y TorClient](https://docs.rs/arti-client/0.48.0/arti_client/struct.TorClient.html)
 - [Wry y motores web](https://docs.rs/wry/0.58.2/wry/)
 - [egui y eframe](https://docs.rs/eframe/0.33.3/eframe/)
-- Documento aportado: Actividad-final-grupal.docx, actividad Pasando la Cebolla.
 - Videos del documento, conservados como referencias de clase, no utilizados como evidencia de pruebas: [video 1](https://youtu.be/mqPf4ML0UBM) y [video 2](https://youtu.be/COw62EQrmWk).
 
-La imagen de marca fue proporcionada por el usuario. Su inclusión no atribuye al proyecto una afiliación con Tor Project ni con las personas o marcas representadas en la imagen. Las dependencias conservan sus propias licencias; consúltalas antes de redistribuir el proyecto públicamente.
