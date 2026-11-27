@@ -53,8 +53,6 @@ cargo build --locked --release
 
 En escritorios Wayland, instala o habilita XWayland con el mecanismo de tu distribución, o entra en una sesión Xorg. El binario Linux utiliza las bibliotecas del sistema; no es un AppImage autónomo.
 
-La compilación y la prueba interactiva local se realizaron en Windows. El soporte Linux tiene código específico y un flujo de CI, pero no debe considerarse verificado hasta ejecutar ese flujo o compilar y probarlo en Linux. La existencia del archivo de CI no significa que ya se haya ejecutado.
-
 ## Controles
 
 | Control | Función |
@@ -148,18 +146,7 @@ Umbral no reproduce el aislamiento entre sitios, la uniformidad de huella digita
 | Sobres físicos y participación del grupo | La aplicación los representa; la dinámica presencial debe realizarla el grupo si la profesora la exige |
 | Bibliografía y sustentación | Fuentes y guion incluidos; la exposición corresponde al grupo |
 
-**Conclusión:** cubre la dinámica digital y una interpretación práctica de “navegador propio que usa Tor”. No permite afirmar un cumplimiento literal del 100 % del documento: el apartado 6 nombra Tor Browser y hay componentes presenciales. Si la profesora exige programar desde cero los nodos, la criptografía o el motor HTML, este proyecto tampoco equivale a ese alcance.
-
-## Guion para exponer
-
-1. Explica la diferencia entre Tor, Arti, Tor Browser y Umbral.
-2. Abre Aula, escribe el mensaje del grupo y pulsa Encapsular / reiniciar.
-3. Asigna los cinco roles y avanza cada paso; pide que cada nodo explique qué información conoce.
-4. Vuelve al navegador y espera la conexión Tor.
-5. Abre la página de comprobación y muestra que reconoce la salida Tor.
-6. Expande Ver saltos reales y explica que son datos de una conexión, no toda la actividad del navegador.
-7. Abre una página HTTPS y explica la diferencia entre cifrado de Tor y cifrado HTTPS.
-8. Presenta los límites y, si se exige literalmente el apartado 6, complementa con una demostración del Tor Browser oficial.
+**Conclusión:** cubre la dinámica digital y una interpretación práctica de “navegador propio que usa Tor”. No permite afirmar un cumplimiento literal del 100 % del documento: el apartado 6 nombra Tor Browser y hay componentes presenciales. 
 
 ## Pruebas reproducibles
 
